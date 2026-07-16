@@ -1,0 +1,90 @@
+/* Container chính */
+.ff-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Tiêu đề */
+.ff-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Cấu trúc Form */
+.ff-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Label cho các input */
+.ff-form label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: -0.75rem; /* Kéo label gần input hơn */
+}
+
+/* Input, Select dùng chung style */
+.ff-form input,
+.ff-form select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+  background-color: #f8fafc;
+  outline: none;
+}
+
+/* Hiệu ứng khi focus */
+.ff-form input:focus,
+.ff-form select:focus {
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+/* Style riêng cho nút Submit */
+.ff-btn-create {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: inline-block;
+}
+
+.ff-btn-create:hover {
+  background-color: #1d4ed8;
+}
+
+.ff-btn-create:active {
+  transform: scale(0.98);
+}
+
+/* Responsive cho mobile */
+@media (max-width: 640px) {
+  .ff-container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+}

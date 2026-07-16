@@ -1,0 +1,63 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.voucherList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .voucherList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .voucherList {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.voucherCard {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.voucherCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  background-color: #fef2f2;
+}
+
+.voucherCode {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #e53935;
+  margin-bottom: 0.25rem;
+}
+
+.voucherDesc {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.voucherDiscount {
+  font-weight: 700;
+  color: #1e40af;
+  font-size: 1rem;
+}

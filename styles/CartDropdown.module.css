@@ -1,0 +1,154 @@
+.dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 340px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  padding: 16px;
+  z-index: 50;
+}
+
+/* Tiêu đề */
+.title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Giỏ hàng trống */
+.empty {
+  text-align: center;
+  font-size: 0.95rem;
+  opacity: 0.7;
+  padding: 20px 0;
+}
+
+/* Danh sách item */
+.items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 260px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  padding-right: 4px;
+}
+
+/* Scrollbar nhẹ */
+.items::-webkit-scrollbar {
+  width: 6px;
+}
+.items::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+/* Item */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Ảnh sản phẩm */
+.image {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+/* Info */
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.name {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.detail {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* Giá */
+.price {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-primary, #2ecc71);
+}
+
+/* Tổng tiền */
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Nút thanh toán */
+.checkoutBtn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--color-secondary, #ff9f43);
+  transition: all 0.25s ease;
+}
+
+.checkoutBtn:hover {
+  background: #f08a24;
+  transform: translateY(-1px);
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .dropdown {
+    width: 92vw;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+
+.viewCart {
+  padding: 6px 16px;       /* Thu nhỏ khoảng cách đệm */
+  font-size: 0.85rem;      /* Chữ nhỏ lại một chút */
+  font-weight: 500;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ddd;  /* Viền mảnh */
+  border-radius: 4px;      /* Bo góc nhẹ */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;     /* Không cho chữ xuống dòng */
+}
+
+.viewCart:hover {
+  background-color: #f8f9fa;
+  border-color: #bbb;
+  color: #000;
+}
+
+.viewCart:active {
+  background-color: #e9ecef;
+  transform: scale(0.97); /* Hiệu ứng nhấn nút nhỏ lại */
+}

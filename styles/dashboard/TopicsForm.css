@@ -1,0 +1,133 @@
+/* TopicsForm.css */
+
+:root {
+  --ff-red: #d62828;
+  --ff-yellow: #fcbf49;
+  --ff-bg: #fdfaf6;
+  --ff-text: #2b2d42;
+  --ff-border: #e2e8f0;
+}
+
+.ff-form-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.ff-form-title {
+  color: var(--ff-red);
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+/* Card bao quanh form */
+.ff-form {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(214, 40, 40, 0.05); /* Bóng đổ nhẹ màu đỏ */
+  border: 2px solid #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Label kiểu Menu Item */
+.ff-form label {
+  font-weight: 800;
+  color: var(--ff-text);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: -0.5rem;
+  padding-left: 0.5rem;
+}
+
+/* Input "Mập mạp" */
+.ff-input {
+  padding: 1rem 1.2rem;
+  border: 2px solid var(--ff-border);
+  border-radius: 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+  outline: none;
+  font-weight: 500;
+}
+
+.ff-input:focus {
+  border-color: var(--ff-yellow);
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(252, 191, 73, 0.2);
+}
+
+/* Nhóm nút bấm */
+.ff-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.ff-btn-primary {
+  flex: 2;
+  background-color: var(--ff-red);
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 4px 0 #9b1b1b;
+  transition: all 0.1s ease;
+}
+
+.ff-btn-primary:hover:not(:disabled) {
+  background-color: #e63946;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #9b1b1b;
+}
+
+.ff-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #9b1b1b;
+}
+
+.ff-btn-primary:disabled {
+  background-color: #cbd5e1;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.ff-btn-secondary {
+  flex: 1;
+  background-color: #f1f5f9;
+  color: #64748b;
+  padding: 1rem;
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ff-btn-secondary:hover {
+  background-color: #e2e8f0;
+  color: var(--ff-text);
+}
+
+/* Hiệu ứng mượt mà khi load trang */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ff-form {
+  animation: slideUp 0.4s ease-out;
+}

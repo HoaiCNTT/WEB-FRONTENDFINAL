@@ -1,0 +1,154 @@
+.fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5a6bff, #8c5aff);
+  color: #fff;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 12px 30px rgba(90, 107, 255, 0.45);
+  transition: transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fab:hover {
+  transform: scale(1.1);
+}
+
+.chatbox {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 330px;
+  height: 480px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  background: linear-gradient(135deg, #6656f7, #8c5aff);
+  color: #fff;
+  padding: 15px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.closeBtn {
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+.body {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f8f9ff;
+  display: flex;
+  flex-direction: column;
+}
+
+.bot {
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 15px 15px 15px 5px;
+  margin-bottom: 12px;
+  max-width: 90%;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  color: #333;
+}
+
+.user {
+  background: linear-gradient(135deg, #8c5aff, #5a6bff);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 15px 15px 5px 15px;
+  margin-bottom: 12px;
+  align-self: flex-end;
+  max-width: 80%;
+  font-size: 14px;
+}
+
+/* Card Styles */
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 8px;
+  background: #fafafa;
+}
+
+.img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.cardName {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.cardPrice {
+  color: #ff4d4f;
+  font-size: 12px;
+}
+
+.footer {
+  display: flex;
+  padding: 10px;
+  gap: 8px;
+  border-top: 1px solid #eee;
+}
+
+.footer input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.footer button {
+  background: #6656f7;
+  color: #fff;
+  border: none;
+  padding: 0 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}

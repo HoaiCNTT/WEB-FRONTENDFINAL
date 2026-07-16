@@ -1,0 +1,183 @@
+/* Layout chính */
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #1a1a1a;
+  border-bottom: 2px solid #f4f4f4;
+  padding-bottom: 1rem;
+}
+
+/* Danh sách sản phẩm */
+.items {
+  margin-bottom: 2rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 15px;
+}
+
+.item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 1rem;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.info p {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0;
+}
+
+.price {
+  font-weight: 600;
+  color: #000;
+}
+
+/* Trạng thái hết hàng */
+.item.disabled {
+  opacity: 0.5;
+  filter: grayscale(1);
+  position: relative;
+}
+
+.item.disabled::after {
+  content: "Hết hàng";
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: #ff4d4f;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+/* Các khối nhập liệu (Địa chỉ, Thanh toán) */
+.block {
+  margin-bottom: 1.5rem;
+}
+
+.block h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  color: #444;
+}
+
+.block textarea,
+.block select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.block textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.block textarea:focus,
+.block select:focus {
+  outline: none;
+  border-color: #0070f3;
+  box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.1);
+}
+
+/* Phần tổng kết và nút bấm */
+.summary {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.summary strong {
+  font-size: 1.4rem;
+  color: #e53e3e;
+  margin-bottom: 1.5rem;
+}
+
+.payBtn {
+  width: 100%;
+  padding: 16px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.payBtn:hover:not(:disabled) {
+  background-color: #005bb5;
+  transform: translateY(-1px);
+}
+
+.payBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.payBtn:disabled {
+  background-color: #bababa;
+  cursor: not-allowed;
+}
+
+/* Thông báo trạng thái */
+.loading, .error, .empty {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.error {
+  color: #ff4d4f;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    margin: 0;
+    border-radius: 0;
+  }
+  
+  .item img {
+    width: 60px;
+    height: 60px;
+  }
+}

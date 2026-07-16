@@ -1,0 +1,23 @@
+.wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.content {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.loading,
+.notFound {
+  padding: 60px;
+  text-align: center;
+  font-size: 18px;
+}

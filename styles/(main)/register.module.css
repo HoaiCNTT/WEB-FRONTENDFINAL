@@ -1,0 +1,95 @@
+/* wrapper cho toàn trang */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+/* thẻ form */
+.card {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* tiêu đề form */
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* thông báo lỗi */
+.error {
+  color: #e74c3c;
+  background-color: #fceae9;
+  border: 1px solid #e74c3c;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* input */
+.inputField {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.inputField:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+/* nút submit */
+.submitButton {
+  background-color: #0070f3;
+  color: #fff;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitButton:disabled {
+  background-color: #a0c4ff;
+  cursor: not-allowed;
+}
+
+.submitButton:hover:not(:disabled) {
+  background-color: #005bb5;
+}
+
+/* footer link */
+.footer {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.footer span {
+  color: #0070f3;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.footer span:hover {
+  text-decoration: underline;
+}

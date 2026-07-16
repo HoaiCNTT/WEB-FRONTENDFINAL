@@ -1,0 +1,402 @@
+.page {
+  padding: 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* ===== Layout ===== */
+.layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+/* ===== LEFT ===== */
+.timeBox {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.timeBox h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 12px 0 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.note {
+  margin-top: 16px;
+  background: #fff7d6;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ===== RIGHT ===== */
+.productBox {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.productHeader {
+  display: flex;
+  align-items: center;
+}
+
+.productHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-right: auto;
+}
+.productHeader > div,
+.productHeader .actions {
+  display: flex;
+  gap: 8px; /* 👈 GIẢM khoảng cách */
+}
+.productHeader button {
+  margin-left: 6px;
+}
+
+
+.addBtn,
+.saveBtn,
+.resetBtn {
+  background: #ff6a00;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== QUICK ===== */
+.quick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0 16px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.quickBtn {
+  background: #ffe0c2;
+  color: #ff6a00;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ===== TABLE ===== */
+.table {
+  margin-top: 16px;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 40px;
+  font-size: 13px;
+  color: #888;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 40px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+/* ===== PRODUCT CELL ===== */
+.product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #f3f3f3;
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ===== PRICE ===== */
+.price {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ===== SALE ===== */
+.sale {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.saleInput {
+  width: 90px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.percent {
+  font-size: 13px;
+  color: #ff6a00;
+  font-weight: 500;
+}
+
+/* ===== DELETE ===== */
+.delete {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ===== SUMMARY ===== */
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 24px;            /* 👈 kiểm soát khoảng cách */
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  font-weight: 500;
+}
+.summary span {
+  margin-left: auto; /* 👈 giảm khoảng cách */
+  white-space: nowrap;
+}
+
+/* ===== LOADING ===== */
+.loading {
+  padding: 40px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.saleInput {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 120px;
+  font-size: 15px;
+}
+
+.error {
+  border: 1px solid #ff4d4f;
+  background: #fff1f0;
+}
+
+.timeError {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #ff4d4f;
+}
+.status {
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.upcoming {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.running {
+  background: #e6fffa;
+  color: #067d68;
+}
+
+.ended {
+  background: #fff1f0;
+  color: #cf1322;
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 1. CẢI THIỆN NÚT BẤM (Phân biệt màu sắc để tránh nhầm lẫn) */
+.resetBtn {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+.resetBtn:hover:not(:disabled) {
+  background: #e5e7eb;
+}
+
+.addBtn {
+  background: #2563eb; /* Màu xanh cho thêm mới */
+}
+.addBtn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.saveBtn {
+  background: #ff6a00; /* Màu cam chủ đạo của bạn */
+}
+.saveBtn:hover:not(:disabled) {
+  background: #e65f00;
+}
+
+/* 2. BỔ SUNG CSS CHO FILTER BAR (Phần tìm kiếm và Select trạng thái) */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  padding-bottom: 16px;
+}
+
+.filters input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.filters input:focus {
+  border-color: #ff6a00;
+}
+
+.filters select {
+  width: 180px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+/* 3. ĐỊNH DẠNG CHO PHẦN THIẾT LẬP NHANH (QUICK APPLY) */
+.quick {
+  background: #fafafa;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px dashed #ddd;
+}
+
+.quick input[type="number"] {
+  width: 80px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.quick span {
+  font-weight: 600;
+  color: #444;
+}
+
+/* 4. TỐI ƯU LẠI TABLE HEADER */
+.head span {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 5. HIỆU ỨNG CHO NÚT XÓA (DELETE) */
+.delete {
+  color: #999;
+  transition: all 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+}
+
+.delete:hover {
+  background: #fff1f0;
+  color: #ff4d4f;
+  transform: scale(1.1);
+}
+
+/* 6. PAGINATION (Dành cho component Pagination của bạn) */
+/* Nếu component Pagination dùng class này */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+/* 7. ĐỊNH DẠNG INPUT KHI CÓ LỖI (SALE > PRICE) */
+.saleInput.error {
+  border-color: #ff4d4f;
+  color: #ff4d4f;
+  background: #fff1f0;
+}
+
+/* 8. RESPONSIVE CƠ BẢN */
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr; /* Chuyển sang 1 cột trên màn hình nhỏ */
+  }
+  
+  .timeBox {
+    position: static;
+  }
+}
+
+/* Tinh chỉnh lại Summary để đẹp hơn */
+.summary b {
+  color: #ff6a00;
+  font-size: 16px;
+}

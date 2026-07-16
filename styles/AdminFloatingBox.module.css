@@ -1,0 +1,102 @@
+/* Container chính nằm ở nửa trên bên phải màn hình */
+.adminFloatBox {
+  position: fixed;
+  top: 25%; /* Căn ở giữa của nửa trên màn hình */
+  right: 24px;
+  transform: translateY(-50%); /* Căn chỉnh chính xác trọng tâm */
+  width: 320px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e5e7eb;
+  z-index: 1000;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Trạng thái khi thu gọn */
+.collapsed {
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 50% 0 0 50%; /* Bo tròn bên trái, vuông bên phải để dính vào mép màn hình */
+  right: 0; /* Đẩy sát vào mép phải khi thu gọn */
+  background: #115dd8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Nút thu gọn / mở rộng */
+.collapseBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 10px;
+  font-weight: bold;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.collapsed .collapseBtn {
+  position: static;
+  background: transparent;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.collapseBtn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+/* Các thành phần nội dung */
+.title {
+  margin: 0 0 8px 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.desc {
+  margin: 0 0 20px 0;
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* Nút bấm Dashboard */
+.adminBtn {
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.adminBtn:hover {
+  background: #4338ca;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+/* Hiệu ứng mờ dần khi đóng mở */
+.adminFloatBox > *:not(.collapseBtn) {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

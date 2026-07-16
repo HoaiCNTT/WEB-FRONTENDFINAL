@@ -1,0 +1,102 @@
+/* Tông màu Fast Food: Đỏ (#e4002b), Vàng (#ffc72c), Đen/Xám */
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  color: #e4002b; /* Màu đỏ đặc trưng */
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.mapWrapper {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 4px solid #ffc72c; /* Viền vàng */
+  margin-bottom: 30px;
+}
+
+.formGroup {
+  margin-bottom: 18px;
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.input:focus, .textarea:focus {
+  border-color: #ffc72c;
+  background-color: #fffdf5;
+}
+
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.errorText {
+  color: #e4002b;
+  font-size: 13px;
+  margin-top: 5px;
+  font-weight: 600;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 15px;
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  border-radius: 50px; /* Bo tròn kiểu hiện đại */
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: transform 0.2s, background-color 0.2s;
+  box-shadow: 0 4px 0 #b30021;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: #ffc72c;
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #dbab26;
+}
+
+.submitBtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 0 0;
+}
+
+.submitBtn:disabled {
+  background-color: #ccc;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.successMsg {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}

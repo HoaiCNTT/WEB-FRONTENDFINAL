@@ -1,0 +1,16 @@
+.policy {
+  background: #f9fafb;
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.container h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}

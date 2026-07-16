@@ -1,0 +1,168 @@
+/* @/styles/dashboard/banner.module.css */
+
+.container {
+  padding: 2rem;
+  background-color: #fffcf5; /* Nền kem nhẹ nhàng */
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 3px dashed #ffc107; /* Đường xé như hóa đơn */
+  padding-bottom: 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #d32f2f; /* Màu đỏ tương ớt đặc trưng */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Nút tạo mới kiểu tròn trịa vui nhộn */
+.btnCreate {
+  background-color: #ffc107; /* Màu vàng phô mai */
+  color: #000;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 0 #e0a800;
+}
+
+.btnCreate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #e0a800;
+  background-color: #ffca2c;
+}
+
+/* Thanh lọc */
+.filterBar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.inputSearch, .selectStatus {
+  border: 2px solid #ffd54f;
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  outline: none;
+  background: white;
+  color: #5d4037;
+}
+
+.inputSearch:focus {
+  border-color: #d32f2f;
+}
+
+/* Bảng phong cách Menu Board */
+.tableWrapper {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(211, 47, 47, 0.05);
+  overflow: hidden;
+  border: 1px solid #ffe082;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #d32f2f;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 15px;
+  border-bottom: 1px solid #fff8e1;
+  color: #5d4037;
+  font-weight: 500;
+}
+
+.table tr:hover {
+  background-color: #fffde7;
+}
+
+/* Ảnh Banner có viền bo tròn mạnh */
+.bannerImg {
+  width: 100px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #ffecb3;
+}
+
+/* Status Pill kiểu tương ớt và mù tạt */
+.statusPill {
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.active {
+  background-color: #4caf50; /* Xanh rau xà lách */
+  color: white;
+}
+
+.inactive {
+  background-color: #bdbdbd;
+  color: white;
+}
+
+/* Các nút hành động */
+.editBtn {
+  color: #ff9800;
+  font-weight: 700;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.deleteBtn {
+  color: #f44336;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: inherit;
+}
+
+/* Phân trang kiểu khoai tây chiên */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.pageBtn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #ffecb3;
+  color: #5d4037;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pageBtnActive {
+  background-color: #d32f2f;
+  color: white;
+  transform: scale(1.1);
+}

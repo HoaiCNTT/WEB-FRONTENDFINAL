@@ -1,0 +1,115 @@
+.page {
+  padding: 24px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.loading {
+  padding: 24px;
+  font-size: 18px;
+  text-align: center;
+  color: #64748b;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.required {
+  color: red;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: #fff;
+  padding: 24px 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.07);
+  border: 1px solid #e5e7eb;
+}
+
+.form label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form input,
+.form select {
+  font-size: 15px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  transition: border-color 0.2s ease;
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: #ef4444;
+  outline: none;
+}
+
+.form select[multiple] {
+  height: 140px;
+  resize: vertical;
+}
+
+.submitBtn {
+  margin-top: 8px;
+  background-color: #ef4444;
+  color: white;
+  font-weight: 700;
+  font-size: 17px;
+  padding: 14px 0;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+
+.submitBtn:disabled {
+  background-color: #fca5a5;
+  cursor: not-allowed;
+}
+.passwordWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordWrapper input {
+  flex: 1;
+  padding-right: 60px; /* đủ chỗ cho nút toggle */
+}
+
+.toggleBtn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.toggleBtn:hover {
+  background: #fee2e2;
+}
+

@@ -1,0 +1,153 @@
+/* ContactsPage.css */
+
+:root {
+  --ff-red: #d62828;
+  --ff-yellow: #fcbf49;
+  --ff-bg: #fdfaf6;
+  --ff-text: #2b2d42;
+  --ff-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  --ff-overlay: rgba(43, 45, 66, 0.6);
+}
+
+.ff-container {
+  padding: 2rem;
+  background-color: var(--ff-bg);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.ff-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER & FILTERS */
+.ff-header { margin-bottom: 1.5rem; }
+.ff-title { font-size: 2rem; font-weight: 900; color: var(--ff-red); text-transform: uppercase; }
+
+.ff-filter-bar {
+  margin-bottom: 1.5rem;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: var(--ff-shadow);
+}
+
+.ff-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.75rem 1rem;
+  border: 2px solid #f1f5f9;
+  border-radius: 12px;
+  outline: none;
+}
+
+.ff-input:focus { border-color: var(--ff-yellow); }
+
+/* TABLE */
+.ff-table-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--ff-shadow);
+}
+
+.ff-table { width: 100%; border-collapse: collapse; text-align: left; }
+.ff-table th { background: var(--ff-yellow); color: #5d4300; padding: 1rem; font-weight: 800; text-transform: uppercase; font-size: 0.8rem; }
+.ff-table td { padding: 1rem; border-bottom: 1px solid #f8f8f8; font-size: 0.9rem; vertical-align: middle; }
+
+.ff-id { color: #94a3b8; font-weight: bold; }
+.ff-title-cell { font-weight: 700; }
+.ff-email { color: #3b82f6; }
+.ff-message { color: #64748b; font-style: italic; max-width: 250px; }
+.ff-date { color: #94a3b8; font-size: 0.85rem; }
+
+/* ACTIONS */
+.ff-actions { display: flex; gap: 0.5rem; justify-content: flex-end; }
+.ff-reply-btn { background: #22c55e; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.ff-delete-btn { background: #fee2e2; color: #ef4444; border: none; padding: 0.4rem 0.8rem; border-radius: 8px; font-weight: bold; cursor: pointer; }
+
+/* PAGINATION */
+.ff-pagination { display: flex; justify-content: center; gap: 0.5rem; margin-top: 2rem; }
+.ff-page-btn { padding: 0.5rem 1rem; border: none; background: #fff; border-radius: 10px; cursor: pointer; font-weight: bold; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.ff-page-btn.active { background: var(--ff-red); color: #fff; }
+
+/* MODAL STYLES */
+.ff-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.ff-modal {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+@keyframes ff-pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.ff-modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.ff-modal-info {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.ff-textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  resize: none;
+  outline: none;
+}
+
+.ff-textarea:focus { border-color: var(--ff-yellow); }
+
+.ff-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.ff-btn-primary {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.ff-btn-primary:active { transform: translateY(2px); box-shadow: none; }
+.ff-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ff-btn-cancel {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ff-loading { text-align: center; padding: 5rem; color: var(--ff-red); font-weight: bold; }

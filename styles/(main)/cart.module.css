@@ -1,0 +1,195 @@
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* Bảng sản phẩm */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.table th {
+  background-color: #f8f9fa;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #666;
+  border-bottom: 2px solid #eee;
+}
+
+.table td {
+  padding: 20px 15px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+/* Cột sản phẩm (Ảnh + Tên) */
+.product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.product span {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Trạng thái hết hàng */
+.outStock {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(255, 0, 0, 0.8);
+  color: white;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  border-radius: 4px;
+}
+
+/* Bộ tăng giảm số lượng */
+.qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  width: fit-content;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.qty button {
+  background: #f8f9fa;
+  border: none;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+}
+
+.qty button:hover {
+  background: #e2e6ea;
+}
+
+.qty span {
+  padding: 0 15px;
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Nút xóa */
+.remove {
+  background: none;
+  border: none;
+  color: #ff4d4f;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+  transition: transform 0.2s;
+}
+
+.remove:hover {
+  transform: scale(1.2);
+}
+
+/* Footer (Tổng tiền + Thanh toán) */
+.footer {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.total {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.total strong {
+  font-size: 1.8rem;
+  color: #d32f2f;
+  margin-left: 10px;
+}
+
+.checkout {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.checkout:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+/* Trạng thái trống/Loading */
+.empty {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+  .table thead {
+    display: none; /* Ẩn tiêu đề bảng trên mobile */
+  }
+
+  .table td {
+    display: block;
+    text-align: right;
+    border-bottom: none;
+    padding: 10px;
+  }
+
+  .table tr {
+    display: block;
+    border-bottom: 2px solid #eee;
+    padding: 15px 0;
+  }
+
+  .table td::before {
+    content: attr(data-label); /* Bạn có thể thêm data-label vào JSX nếu muốn hiển thị tên cột */
+    float: left;
+    font-weight: bold;
+  }
+
+  .product {
+    justify-content: flex-end;
+  }
+
+  .qty {
+    margin-left: auto;
+  }
+}

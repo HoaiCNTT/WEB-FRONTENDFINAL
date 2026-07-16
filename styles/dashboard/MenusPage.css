@@ -1,0 +1,221 @@
+/* Container & Wrapper */
+.ff-container {
+  padding: 24px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  color: #333;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.ff-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Loading State */
+.ff-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Header Section */
+.ff-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ff-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.ff-btn-create {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.ff-btn-create:hover {
+  background-color: #1d4ed8;
+}
+
+/* Filter Bar */
+.ff-filter-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.ff-input {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.ff-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.ff-select {
+  padding: 10px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* Table Card */
+.ff-table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.ff-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ff-table th {
+  background-color: #f9fafb;
+  padding: 14px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.ff-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.ff-table tr:hover {
+  background-color: #fbfcfe;
+}
+
+/* Specific Table Cells */
+.ff-id {
+  font-family: monospace;
+  color: #6b7280;
+}
+
+.ff-link {
+  color: #2563eb;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ff-empty {
+  text-align: center;
+  padding: 40px !important;
+  color: #9ca3af;
+}
+
+/* Status Badges */
+.ff-status {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.ff-status.active {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.ff-status.inactive {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Action Buttons */
+.ff-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.ff-edit-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ff-edit-link:hover {
+  text-decoration: underline;
+}
+
+.ff-delete-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: 500;
+  padding: 0;
+}
+
+.ff-delete-btn:hover {
+  text-decoration: underline;
+}
+
+/* Pagination */
+.ff-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.ff-page-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.ff-page-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.ff-page-btn.active {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}

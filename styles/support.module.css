@@ -1,0 +1,14 @@
+.support {
+  background: #eef6ff;
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.container h1 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}

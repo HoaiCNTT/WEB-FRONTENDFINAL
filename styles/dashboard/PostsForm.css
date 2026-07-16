@@ -1,0 +1,165 @@
+/* PostsForm.css */
+
+:root {
+  --ff-red: #d62828;
+  --ff-yellow: #fcbf49;
+  --ff-bg: #fdfaf6;
+  --ff-text: #2b2d42;
+  --ff-border: #e2e8f0;
+}
+
+.ff-form-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--ff-bg);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.ff-form-title {
+  color: var(--ff-red);
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+/* Thẻ Form trắng nổi bật */
+.ff-form {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+/* Các cụm Input */
+.ff-field {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ff-field label {
+  font-weight: 700;
+  color: var(--ff-text);
+  font-size: 0.95rem;
+  padding-left: 0.5rem;
+}
+
+/* Styling cho Input, Select, Textarea */
+.ff-input, 
+.ff-select, 
+.ff-textarea {
+  padding: 1rem;
+  border: 2px solid var(--ff-border);
+  border-radius: 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+  outline: none;
+}
+
+.ff-input:focus, 
+.ff-select:focus, 
+.ff-textarea:focus {
+  border-color: var(--ff-yellow);
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(252, 191, 73, 0.15);
+}
+
+.ff-textarea {
+  resize: vertical;
+  min-height: 150px;
+  line-height: 1.5;
+}
+
+/* Nhóm nút bấm Action */
+.ff-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.ff-btn-primary {
+  flex: 2;
+  background-color: var(--ff-red);
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 4px 0 #9b1b1b;
+  transition: all 0.1s ease;
+}
+
+.ff-btn-primary:hover {
+  background-color: #e63946;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #9b1b1b;
+}
+
+.ff-btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #9b1b1b;
+}
+
+.ff-btn-primary:disabled {
+  background-color: #cbd5e1;
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.ff-btn-secondary {
+  flex: 1;
+  background-color: #f1f5f9;
+  color: #64748b;
+  padding: 1rem;
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ff-btn-secondary:hover {
+  background-color: #e2e8f0;
+  color: var(--ff-text);
+}
+
+/* Loading & Error */
+.ff-loading {
+  text-align: center;
+  padding: 5rem;
+  font-weight: bold;
+  color: var(--ff-red);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.ff-error {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  margin: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .ff-actions {
+    flex-direction: column;
+  }
+  .ff-form-container {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,306 @@
+.categories-page {
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  background: #fff7ed;
+}
+
+/* =========================
+   HEADER
+========================= */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 24px;
+  margin: 0;
+  color: #9a3412;
+}
+
+/* =========================
+   LIST
+========================= */
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* =========================
+   CARD
+========================= */
+.category-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(234, 88, 12, 0.15);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(234, 88, 12, 0.25);
+}
+
+.category-card .left {
+  display: flex;
+  gap: 16px;
+}
+
+/* =========================
+   IMAGE
+========================= */
+.category-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff1e6;
+  flex-shrink: 0;
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  font-size: 12px;
+  color: #c2410c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.category-card h3 {
+  margin: 0;
+  font-size: 19px;
+  color: #7c2d12;
+}
+
+.slug {
+  font-size: 13px;
+  color: #9a3412;
+  margin-top: 4px;
+}
+
+.meta {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   CHIPS
+========================= */
+.chip {
+  background: #ffedd5;
+  color: #9a3412;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.chip.parent {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* =========================
+   STATUS
+========================= */
+.status {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.status.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  padding: 7px 14px;
+  font-size: 13px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+  color: #fff;
+}
+
+.btn.ghost {
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.btn.danger {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* =========================
+   LOADING
+========================= */
+.loading {
+  padding: 24px;
+  font-size: 15px;
+  color: #9a3412;
+}
+/* =========================
+   BỔ SUNG: FILTERS (Thanh tìm kiếm & lọc)
+========================= */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 16px;
+  border-radius: 999px; /* Đồng bộ với style bo tròn của bạn */
+  border: 1px solid #ffedd5;
+  background: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+  color: #7c2d12;
+  box-shadow: 0 2px 6px rgba(234, 88, 12, 0.05);
+}
+
+.filters input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.filters select {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #ffedd5;
+  background: #ffffff;
+  color: #7c2d12;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  min-width: 140px;
+  transition: all 0.2s ease;
+}
+
+.filters select:focus {
+  border-color: #f97316;
+}
+
+/* =========================
+   BỔ SUNG: EMPTY STATE (Khi không có dữ liệu)
+========================= */
+.empty {
+  grid-column: 1 / -1; /* Trải dài hết các cột */
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  border: 2px dashed #fed7aa;
+  color: #9a3412;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* =========================
+   TỐI ƯU: RESPONSIVE (Cho điện thoại & Máy tính bảng)
+========================= */
+
+/* Khi màn hình nhỏ hơn 1024px, chuyển về 1 cột */
+@media (max-width: 1024px) {
+  .category-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Khi màn hình nhỏ hơn 640px (Điện thoại) */
+@media (max-width: 640px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  
+  .category-card {
+    flex-direction: column; /* Chuyển actions xuống dưới */
+  }
+
+  .category-card .actions {
+    justify-content: flex-end;
+    border-top: 1px solid #fff7ed;
+    padding-top: 12px;
+    width: 100%;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters select {
+    width: 100%;
+  }
+}
+
+/* =========================
+   HIỆU ỨNG LOADING XỊN HƠN
+========================= */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}

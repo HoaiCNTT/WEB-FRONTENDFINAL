@@ -1,0 +1,152 @@
+/* CONTAINER */
+.page {
+  padding: 2rem;
+  background-color: #fffdf5; /* Nền kem nhẹ */
+  min-height: 100vh;
+  font-family: 'Poppins', 'Inter', -apple-system, sans-serif;
+}
+
+.page h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #d32f2f; /* Màu đỏ tương ớt */
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  border-bottom: 4px dashed #ffca28; /* Đường xé hóa đơn */
+  padding-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+/* LIST & CARD */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 800px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #fff3e0;
+  box-shadow: 0 8px 24px rgba(211, 47, 47, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.01);
+  border-color: #ffca28;
+}
+
+/* INFO SECTION */
+.info {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #3e2723; /* Nâu socola */
+  text-transform: capitalize;
+}
+
+.desc {
+  margin: 4px 0 0 0;
+  font-size: 0.9rem;
+  color: #795548;
+  line-height: 1.5;
+}
+
+/* CONTROLS (Input & Toggle) */
+.control {
+  display: flex;
+  align-items: center;
+}
+
+/* Style cho input số */
+.control input[type="number"] {
+  width: 100px;
+  padding: 10px 14px;
+  border: 2px solid #ffe082;
+  border-radius: 12px;
+  font-family: inherit;
+  font-weight: 700;
+  color: #d32f2f;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.control input[type="number"]:focus {
+  border-color: #d32f2f;
+  box-shadow: 0 0 0 4px rgba(211, 47, 47, 0.1);
+}
+
+.control input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* TOGGLE SWITCH STYLE */
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 56px;
+  height: 30px;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #eeeeee;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.toggle input:checked + .slider {
+  background-color: #4caf50; /* Xanh lá rau sống */
+}
+
+.toggle input:focus + .slider {
+  box-shadow: 0 0 1px #4caf50;
+}
+
+.toggle input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* HIỆU ỨNG LOADING TRÊN ITEM ĐANG SAVE */
+.card[data-saving="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+  background-color: #f5f5f5;
+}

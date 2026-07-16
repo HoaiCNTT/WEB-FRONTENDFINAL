@@ -1,0 +1,121 @@
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.momoTitle {
+  color: #d82d8b;
+}
+
+/* =========================
+   INFO BOX
+========================= */
+
+.box {
+  background: linear-gradient(135deg, #f9fafb, #f3f4f6);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.box p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.box strong {
+  color: #111827;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.actions button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.actions button:active {
+  transform: scale(0.97);
+}
+
+/* SUCCESS */
+
+.success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+}
+
+.success:hover {
+  opacity: 0.9;
+}
+
+/* PENDING */
+
+.pending {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.pending:hover {
+  background: #e5e7eb;
+}
+
+/* CANCEL */
+
+.cancel {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #fff;
+}
+
+.cancel:hover {
+  opacity: 0.9;
+}
+
+/* =========================
+   MOBILE FEEL
+========================= */
+
+@media (max-width: 480px) {
+  .container {
+    margin: 0;
+    min-height: 100vh;
+    border-radius: 0;
+  }
+}

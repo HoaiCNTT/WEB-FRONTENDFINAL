@@ -1,0 +1,191 @@
+/* --- TỔNG THỂ --- */
+.ordersPage {
+  padding: 24px;
+  background-color: #fffaf0; /* Màu nền kem nhẹ cho cảm giác thực phẩm */
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 900;
+  color: #d62828; /* Đỏ đậm Fastfood */
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  border-left: 8px solid #fcbf49; /* Vàng Mustard */
+  padding-left: 16px;
+}
+
+/* --- THANH LỌC (FILTERS) --- */
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(214, 40, 40, 0.05);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 280px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 2px solid #f1f1f1;
+  font-size: 14px;
+  transition: all 0.3s;
+  background-color: #fafafa;
+}
+
+.searchInput:focus {
+  border-color: #fcbf49;
+  background-color: white;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(252, 191, 73, 0.15);
+}
+
+.select {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 2px solid #f1f1f1;
+  background-color: white;
+  font-weight: 600;
+  color: #444;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.select:focus {
+  border-color: #fcbf49;
+  outline: none;
+}
+
+/* --- BẢNG DỮ LIỆU --- */
+.tableContainer {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  border: 1px solid #f1f1f1;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background-color: #fcbf49;
+  color: #5c4033; /* Nâu cà phê đậm */
+  padding: 18px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #f9f9f9;
+  vertical-align: middle;
+}
+
+.table tr:hover {
+  background-color: #fffef0;
+}
+
+/* --- USER & AVATAR --- */
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.userAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px; /* Bo góc kiểu hiện đại */
+  object-fit: cover;
+  border: 2px solid #fcbf49;
+}
+
+.userName {
+  font-weight: 700;
+  color: #222;
+  font-size: 14px;
+}
+
+.userId {
+  font-size: 12px;
+  color: #999;
+}
+
+/* --- CHI TIẾT ĐƠN HÀNG --- */
+.orderId {
+  color: #d62828;
+  font-weight: 800;
+  font-family: 'Monaco', monospace;
+}
+
+.totalAmount {
+  font-weight: 800;
+  color: #2a9d8f; /* Xanh lá tươi sạch */
+  font-size: 16px;
+}
+
+.statusBadge {
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* --- HÀNH ĐỘNG (ACTIONS) --- */
+.actionLinks {
+  display: flex;
+  gap: 10px;
+}
+
+.viewLink, .editLink {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.viewLink {
+  background-color: #eaeaea;
+  color: #555;
+}
+
+.viewLink:hover {
+  background-color: #ddd;
+}
+
+.editLink {
+  background-color: #d62828;
+  color: white;
+}
+
+.editLink:hover {
+  background-color: #b92121;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(214, 40, 40, 0.2);
+}
+
+.emptyRow {
+  text-align: center;
+  padding: 80px !important;
+  color: #ccc;
+  font-size: 18px;
+  font-weight: 600;
+}

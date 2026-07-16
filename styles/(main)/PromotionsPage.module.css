@@ -1,0 +1,83 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #222;
+  text-align: center;
+}
+
+.promotionList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .promotionList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .promotionList {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.promotionCard {
+  border: 1px solid #e0e0e0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+  background-color: #fff;
+  cursor: pointer;
+  position: relative;
+}
+
+.promotionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  background-color: #fef3f3;
+}
+
+.promotionName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #e53935;
+}
+
+.promotionDescription {
+  color: #555;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.promotionDiscount {
+  font-weight: bold;
+  color: #d32f2f;
+  background-color: #fdecea;
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Badge for percent/amount */
+.badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background-color: #e53935;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+}

@@ -1,0 +1,232 @@
+/* ===================== WRAPPER ===================== */
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding: 48px;
+  background: #fff8f0;
+  min-height: 100vh;
+}
+
+.loading {
+  padding: 100px;
+  text-align: center;
+  font-size: 20px;
+  color: #555;
+}
+
+/* ===================== IMAGE ===================== */
+.imageBox {
+  background: rgb(116, 43, 43);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.15);
+  max-width: 100%;
+}
+
+.imageBox img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.imageBox img:hover {
+  transform: scale(1.05);
+}
+
+/* ===================== INFO ===================== */
+.info h1 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #2b2b2b;
+  margin-bottom: 8px;
+}
+
+.category {
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 900;
+  color: #e53935;
+  margin: 16px 0;
+}
+
+.block h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* ===================== OPTIONS ===================== */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.option,
+.optionActive {
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-weight: 700;
+  border: 2px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  background: #ffe0e0;
+  border-color: #ff8a65;
+}
+
+.optionActive {
+  background: #e53935;
+  color: white;
+  border-color: #e53935;
+}
+
+.optionActive:hover {
+  opacity: 0.9;
+}
+
+/* ===================== QUANTITY ===================== */
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.quantity button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffe0e0;
+  color: #e53935;
+  font-size: 22px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quantity button:hover {
+  background: #ffcccb;
+}
+
+.quantity button:active {
+  transform: scale(0.9);
+}
+
+.quantity span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===================== ACTION BUTTONS ===================== */
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.addCart, .buyNow {
+  flex: 1;
+  padding: 16px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.addCart {
+  background: #ff9800;
+  color: white;
+}
+
+.addCart:hover {
+  background: #e68a00;
+}
+
+.addCart:active {
+  transform: scale(0.95);
+}
+
+.buyNow {
+  background: #e53935;
+  color: white;
+}
+
+.buyNow:hover {
+  background: #d32f2f;
+}
+
+.buyNow:active {
+  transform: scale(0.95);
+}
+
+/* ===================== INGREDIENTS ===================== */
+.ingredientsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ingredientsList li {
+  background-color: #fef3c7;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #b45309;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.ingredientsList li:hover {
+  background-color: #fde68a;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media screen and (max-width: 1024px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .info h1 {
+    font-size: 28px;
+  }
+
+  .price {
+    font-size: 28px;
+  }
+}
+/* ===== RELATED PRODUCTS ===== */
+.relatedSection {
+  grid-column: 1 / -1;
+  max-width: 1200px;
+  margin: 80px auto 0;
+  padding: 0 16px;
+}
+
+.relatedTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+

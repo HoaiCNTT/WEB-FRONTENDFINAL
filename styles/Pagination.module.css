@@ -1,0 +1,57 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+/* Nút Prev / Next */
+.navBtn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background: #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: #d1d5db;
+}
+
+.navBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Nút số trang */
+.pageBtn {
+  min-width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background: #f3f4f6;
+  transition: all 0.2s ease;
+}
+
+.pageBtn:hover {
+  background: #e5e7eb;
+}
+
+/* Trang hiện tại */
+.active {
+  background: var(--color-accent, #ee5253);
+  color: white;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .pagination {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}

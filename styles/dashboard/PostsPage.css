@@ -1,0 +1,162 @@
+/* PostsPage.css */
+:root {
+    --primary-red: #d62828;
+    --mustard-yellow: #fcbf49;
+    --soft-white: #fdfaf6;
+    --dark-text: #2b2d42;
+    --shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.ff-container {
+    background-color: var(--soft-white);
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+    color: var(--dark-text);
+}
+
+.ff-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header */
+.ff-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.ff-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--primary-red);
+    margin: 0;
+}
+
+.ff-btn-create {
+    background-color: var(--primary-red);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #9b1b1b;
+    transition: all 0.2s;
+}
+
+.ff-btn-create:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #9b1b1b;
+}
+
+/* Filters */
+.ff-filter-bar {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    background: white;
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.ff-input, .ff-select {
+    padding: 0.6rem 1rem;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    outline: none;
+}
+
+.ff-input:focus, .ff-select:focus {
+    border-color: var(--mustard-yellow);
+}
+
+/* Table */
+.ff-table-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.ff-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ff-table th {
+    background: var(--mustard-yellow);
+    padding: 1rem;
+    text-align: left;
+    color: #5d4300;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.ff-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #f8f8f8;
+}
+
+.ff-id { color: #999; font-weight: bold; }
+.ff-title-cell { font-weight: 700; color: #1a1a1a; }
+.ff-slug { color: #888; font-size: 0.85rem; }
+
+.ff-topic-tag {
+    background: #fff3d6;
+    color: #b08200;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.ff-status-badge {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.ff-status-badge.active { background: #e6ffed; color: #22c55e; }
+.ff-status-badge.inactive { background: #f1f1f1; color: #999; }
+
+.ff-actions { text-align: right; }
+.ff-edit-link { color: #3b82f6; text-decoration: none; margin-right: 1rem; font-weight: bold; }
+.ff-delete-btn { color: #ef4444; background: none; border: none; cursor: pointer; font-weight: bold; }
+
+/* Pagination */
+.ff-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.ff-page-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.ff-page-btn.active {
+    background: var(--primary-red);
+    color: white;
+}
+
+.ff-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    font-weight: bold;
+    color: var(--primary-red);
+}

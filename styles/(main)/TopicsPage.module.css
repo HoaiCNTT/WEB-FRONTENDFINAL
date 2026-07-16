@@ -1,0 +1,59 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #222;
+  text-align: center;
+}
+
+.topicsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .topicsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .topicsGrid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.topicCard {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+  cursor: pointer;
+}
+
+.topicCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  background-color: #fef3f3;
+}
+
+.topicName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #e53935;
+}
+
+.topicDescription {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}

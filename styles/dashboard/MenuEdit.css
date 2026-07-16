@@ -1,0 +1,136 @@
+/* Container & Layout */
+.ff-container {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header & Title */
+.ff-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.ff-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* Form Styles */
+.ff-form {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.ff-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: -0.8rem;
+}
+
+.ff-form input,
+.ff-form select {
+  padding: 0.8rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  transition: all 0.2s;
+}
+
+.ff-form input:focus,
+.ff-form select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+/* Buttons & Actions */
+.ff-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.ff-btn-save {
+  flex: 2;
+  background-color: #6366f1;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ff-btn-save:hover {
+  background-color: #4f46e5;
+}
+
+.ff-btn-cancel, 
+.ff-btn-back {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.ff-btn-cancel {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.ff-btn-cancel:hover {
+  background-color: #e2e8f0;
+}
+
+.ff-btn-back {
+  background-color: transparent;
+  color: #6366f1;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #e2e8f0;
+  font-size: 0.85rem;
+}
+
+.ff-btn-back:hover {
+  background-color: #f8fafc;
+}
+
+/* Loading State */
+.ff-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-style: italic;
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .ff-actions {
+    flex-direction: column;
+  }
+  .ff-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,210 @@
+.footer {
+  margin-top: 80px;
+  padding-top: 60px;
+  background:
+    radial-gradient(circle at top left, #6ee7d8, transparent 45%),
+    linear-gradient(180deg, #fffaf3, #f0fdfa);
+  position: relative;
+  color: #123437;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Container dùng Flexbox để dễ responsive */
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Mỗi section có flex-basis, min & max width để tự co giãn */
+.brandSection,
+.pagesSection,
+.infoSection,
+.subscribeSection,
+.locationSection {
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 28px 30px;
+  box-sizing: border-box;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s ease;
+  min-width: 240px;
+  flex-grow: 1;
+  flex-basis: 280px;
+  max-width: 100%;
+}
+
+/* Màu nền hơi khác cho pages và info cho phân biệt */
+.pagesSection,
+.infoSection {
+  background: rgba(255,255,255,0.45);
+}
+
+/* Subscribe section rộng hơn vì có input */
+.subscribeSection {
+  flex-basis: 400px;
+  min-width: 300px;
+}
+
+/* Hover effect nhẹ */
+.brandSection:hover,
+.pagesSection:hover,
+.infoSection:hover,
+.subscribeSection:hover,
+.locationSection:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+}
+
+/* Tiêu đề */
+.brandSection h2,
+.pagesSection h2,
+.infoSection h2,
+.subscribeSection h2,
+.locationSection h2 {
+  font-family: var(--font-display, sans-serif);
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+}
+
+/* Links list */
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin-bottom: 8px;
+}
+
+.links a {
+  position: relative;
+  color: #123437;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6ee7d8, #ffd1c1);
+  transition: width 0.35s cubic-bezier(0.22,1,0.36,1);
+}
+
+.links a:hover {
+  color: #ff7a5a;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+/* Subscribe input */
+.subscribeInput {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.9);
+  margin-bottom: 12px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.08);
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+/* Social buttons */
+.social {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.social a {
+  background: linear-gradient(135deg, #6ee7d8, #ffd1c1);
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #123437;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social a:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Chatbox */
+.chatbox {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 80;
+}
+
+.chatbox button {
+  background: linear-gradient(135deg, #ff7a5a, #ffd1c1);
+  color: #fff;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s ease;
+}
+
+.chatbox button:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+}
+
+/* Bottom copyright text */
+.bottom {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #0f2a2e;
+  opacity: 0.75;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .brandSection,
+  .pagesSection,
+  .infoSection,
+  .subscribeSection,
+  .locationSection {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .chatbox {
+    right: 14px;
+    bottom: 14px;
+  }
+}

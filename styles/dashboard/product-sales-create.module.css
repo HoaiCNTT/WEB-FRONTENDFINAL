@@ -1,0 +1,84 @@
+.page {
+  padding: 24px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.filter {
+  margin-bottom: 12px;
+}
+
+.input {
+  padding: 8px 10px;
+  width: 280px;
+}
+
+.table {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.head,
+.row {
+  display: grid;
+  grid-template-columns: 40px 1.5fr 1fr 1fr;
+  padding: 10px;
+  align-items: center;
+}
+
+.head {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+.row {
+  border-top: 1px solid #eee;
+}
+
+.row:hover {
+  background: #fafafa;
+}
+
+.disabled {
+  opacity: 0.5;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.setting {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  max-width: 420px;
+}
+
+.rowInput {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.submit {
+  background: #1677ff;
+  color: #fff;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
